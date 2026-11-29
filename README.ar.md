@@ -11,7 +11,7 @@
 | 1 | Recall in Four Hours: تتبع الـ lots في مصنع بسكويت | تتبع التصنيع | 23 جدول 3NF، 9 triggers، 2 views، 16 استعلام | [recall-in-four-hours-lot-genealogy](https://github.com/Ibrahim-Al-Jid/recall-in-four-hours-lot-genealogy) |
 | 2 | Wearing Many Hats: سجل قضايا المحاكم | القضاء | 16 جدول 3NF، 10 triggers، 3 views، 12 استعلام | [wearing-many-hats-court-case-registry](https://github.com/Ibrahim-Al-Jid/wearing-many-hats-court-case-registry) |
 | 3 | Legal to Fly: جدولة أطقم الطيران | تشغيل الطيران | 23 جدول 3NF، 15 trigger، 6 views، 16 استعلام | [legal-to-fly-crew-rostering](https://github.com/Ibrahim-Al-Jid/legal-to-fly-crew-rostering) |
-| 4 | Whose Was It? ملكية قطع المتاحف | المتاحف والمجموعات | جاري البناء | - |
+| 4 | Whose Was It? ملكية قطع المتاحف | المتاحف والمجموعات | 10 جداول 3NF، 5 triggers، 2 views، 13 استعلام | [whose-was-it-museum-provenance](https://github.com/Ibrahim-Al-Jid/whose-was-it-museum-provenance) |
 | 5 | The Prerequisite Maze: المناهج والجداول | التعليم العالي | 16 جدول 3NF، 10 triggers، 3 views، 12 استعلام | [prerequisite-maze-curriculum-timetable](https://github.com/Ibrahim-Al-Jid/prerequisite-maze-curriculum-timetable) |
 | 6 | Gam'eya: الجمعيات | تمويل غير رسمي | 16 جدول 3NF، 16 trigger، 5 views، 14 استعلام | [gameya-rotating-savings-circles](https://github.com/Ibrahim-Al-Jid/gameya-rotating-savings-circles) |
 | 7 | The Plot That Split: تاريخ الأرض والمحاصيل | الزراعة | جاري البناء | - |
@@ -61,7 +61,7 @@
 
 **الاستعلامات.** القطع اللي عندها فراغ في الملكية أكتر من 5 سنين بين 1933 و1945؛ القطع اللي أجزاؤها في مؤسسات مختلفة؛ أزواج الادعاءات اللي بتتعارض عن المالك في نفس الفترة.
 
-**الريبو:** جاري البناء.
+**الريبو:** [whose-was-it-museum-provenance](https://github.com/Ibrahim-Al-Jid/whose-was-it-museum-provenance) - 10 جداول 3NF، 5 triggers، 2 views، 13 استعلام، الخمس إجابات الأساسية اتعاد حسابها بكود Python مستقل، 12 اختبار داتا غلط، وحدّين صريحين مكتوبين في ملف المشاكل.
 
 ### 5. The Prerequisite Maze: المناهج والجداول
 

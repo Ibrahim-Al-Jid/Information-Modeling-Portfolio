@@ -11,7 +11,7 @@ Ten database design projects from the Information Modeling Project (Faculty of C
 | 1 | Recall in Four Hours: A Food Factory's Lot Genealogy | Manufacturing traceability | 23 tables in 3NF, 9 triggers, 2 views, 16 queries | [recall-in-four-hours-lot-genealogy](https://github.com/Ibrahim-Al-Jid/recall-in-four-hours-lot-genealogy) |
 | 2 | Wearing Many Hats: A Court Case Registry | Courts and judiciary | 16 tables in 3NF, 10 triggers, 3 views, 12 queries | [wearing-many-hats-court-case-registry](https://github.com/Ibrahim-Al-Jid/wearing-many-hats-court-case-registry) |
 | 3 | Legal to Fly: Airline Crew Rostering | Aviation operations | 23 tables in 3NF, 15 triggers, 6 views, 16 queries | [legal-to-fly-crew-rostering](https://github.com/Ibrahim-Al-Jid/legal-to-fly-crew-rostering) |
-| 4 | Whose Was It? Museum Provenance | Museums and collections | in progress | - |
+| 4 | Whose Was It? Museum Provenance | Museums and collections | 10 tables in 3NF, 5 triggers, 2 views, 13 queries | [whose-was-it-museum-provenance](https://github.com/Ibrahim-Al-Jid/whose-was-it-museum-provenance) |
 | 5 | The Prerequisite Maze: Curriculum and Timetable | Higher education | 16 tables in 3NF, 10 triggers, 3 views, 12 queries | [prerequisite-maze-curriculum-timetable](https://github.com/Ibrahim-Al-Jid/prerequisite-maze-curriculum-timetable) |
 | 6 | Gam'eya: Rotating Savings Circles | Informal finance | 16 tables in 3NF, 16 triggers, 5 views, 14 queries | [gameya-rotating-savings-circles](https://github.com/Ibrahim-Al-Jid/gameya-rotating-savings-circles) |
 | 7 | The Plot That Split: Farm Land and Crop History | Agriculture | in progress | - |
@@ -61,7 +61,7 @@ Every finished project runs on SQLite from a build script, and every number abov
 
 **Queries it answers.** Objects with an ownership gap of more than five years between 1933 and 1945; objects whose parts are held by different institutions; pairs of claims that contradict each other about the owner in the same period.
 
-**Repository:** in progress.
+**Repository:** [whose-was-it-museum-provenance](https://github.com/Ibrahim-Al-Jid/whose-was-it-museum-provenance) - 10 tables in 3NF, 5 triggers, 2 views, 13 queries, the five key answers recomputed in independent Python, 12 bad-data tests, and two honest limits written into the problems log.
 
 ### 5. The Prerequisite Maze: Curriculum and Timetable
 
