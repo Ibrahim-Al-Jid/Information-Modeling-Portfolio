@@ -16,8 +16,8 @@ Ten database design projects from the Information Modeling Project (Faculty of C
 | 6 | Gam'eya: Rotating Savings Circles | Informal finance | 16 tables in 3NF, 16 triggers, 5 views, 14 queries | [gameya-rotating-savings-circles](https://github.com/Ibrahim-Al-Jid/gameya-rotating-savings-circles) |
 | 7 | The Plot That Split: Farm Land and Crop History | Agriculture | in progress | - |
 | 8 | Family Tree With Doubt: Genealogy of Conflicting Records | Archival genealogy | 14 tables in 3NF, 15 triggers, 14 views, 17 queries | [family-tree-with-doubt-genealogy](https://github.com/Ibrahim-Al-Jid/family-tree-with-doubt-genealogy) |
-| 9 | Scene 42: A Film Production Schedule | Film production | in progress | - |
-| 10 | Relief Convoy: Disaster Logistics | Humanitarian logistics | in progress | - |
+| 9 | Scene 42: A Film Production Schedule | Film production | 22 tables in 3NF, 9 triggers, 6 views, 12 queries | [scene-42-film-production-schedule](https://github.com/Ibrahim-Al-Jid/scene-42-film-production-schedule) |
+| 10 | Relief Convoy: Disaster Logistics | Humanitarian logistics | 24 tables in 3NF, 13 triggers, 3 views, 14 queries | [relief-convoy-disaster-logistics](https://github.com/Ibrahim-Al-Jid/relief-convoy-disaster-logistics) |
 
 Every finished project runs on SQLite from a build script, and every number above comes from the repository itself, not from a plan.
 
@@ -111,7 +111,7 @@ Every finished project runs on SQLite from a build script, and every number abov
 
 **Queries it answers.** Scenes that need actor A on day D; days on which the permit of location L has expired; props used in scenes shot on different days.
 
-**Repository:** in progress.
+**Repository:** [scene-42-film-production-schedule](https://github.com/Ibrahim-Al-Jid/scene-42-film-production-schedule) - 22 tables in 3NF, 9 business-rule triggers, 6 views, 12 queries, and both diagrams drawn from the model.
 
 ### 10. Relief Convoy: Disaster Logistics
 
@@ -121,7 +121,7 @@ Every finished project runs on SQLite from a build script, and every number abov
 
 **Queries it answers.** Unmet needs per shelter and category; tracing a donation to every shelter that received part of it; expired stock in a warehouse; convoys carrying substituted items.
 
-**Repository:** in progress.
+**Repository:** [relief-convoy-disaster-logistics](https://github.com/Ibrahim-Al-Jid/relief-convoy-disaster-logistics) - 24 tables in 3NF, 13 business-rule triggers, 3 views, 14 queries, the four required queries re-checked in independent Python, 30 bad-data rejections plus a positive control, and a volume scale test.
 
 ## How each project is built
 

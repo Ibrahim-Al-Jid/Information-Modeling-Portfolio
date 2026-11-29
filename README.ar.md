@@ -16,8 +16,8 @@
 | 6 | Gam'eya: الجمعيات | تمويل غير رسمي | 16 جدول 3NF، 16 trigger، 5 views، 14 استعلام | [gameya-rotating-savings-circles](https://github.com/Ibrahim-Al-Jid/gameya-rotating-savings-circles) |
 | 7 | The Plot That Split: تاريخ الأرض والمحاصيل | الزراعة | جاري البناء | - |
 | 8 | Family Tree With Doubt: شجرة عائلة بمصادر متعارضة | الأنساب والأرشيف | 14 جدول 3NF، 15 trigger، 14 views، 17 استعلام | [family-tree-with-doubt-genealogy](https://github.com/Ibrahim-Al-Jid/family-tree-with-doubt-genealogy) |
-| 9 | Scene 42: جدول تصوير فيلم | إنتاج الأفلام | جاري البناء | - |
-| 10 | Relief Convoy: لوجستيات الكوارث | الإغاثة | جاري البناء | - |
+| 9 | Scene 42: جدول تصوير فيلم | إنتاج الأفلام | 22 جدول 3NF، 9 triggers، 6 views، 12 استعلام | [scene-42-film-production-schedule](https://github.com/Ibrahim-Al-Jid/scene-42-film-production-schedule) |
+| 10 | Relief Convoy: لوجستيات الكوارث | الإغاثة | 24 جدول 3NF، 13 trigger، 3 views، 14 استعلام | [relief-convoy-disaster-logistics](https://github.com/Ibrahim-Al-Jid/relief-convoy-disaster-logistics) |
 
 كل مشروع خلص بيشتغل على SQLite من سكريبت بناء، وكل رقم فوق مأخوذ من الريبو نفسه مش من خطة.
 
@@ -111,7 +111,7 @@
 
 **الاستعلامات.** المشاهد اللي محتاجة ممثل معين في يوم معين؛ الأيام اللي تصريح مكان معين انتهى فيها؛ الإكسسوارات المستخدمة في مشاهد اتصورت في أيام مختلفة.
 
-**الريبو:** جاري البناء.
+**الريبو:** [scene-42-film-production-schedule](https://github.com/Ibrahim-Al-Jid/scene-42-film-production-schedule) - 22 جدول 3NF، 9 triggers لقواعد العمل، 6 views، 12 استعلام، والرسمتين مرسومين من النموذج.
 
 ### 10. Relief Convoy: لوجستيات الكوارث
 
@@ -121,7 +121,7 @@
 
 **الاستعلامات.** الاحتياجات غير المغطاة لكل مأوى وفئة؛ تتبع تبرع لكل مأوى وصله جزء منه؛ المخزون المنتهي في مخزن معين؛ المواكب اللي شايلة أصناف مبدلة.
 
-**الريبو:** جاري البناء.
+**الريبو:** [relief-convoy-disaster-logistics](https://github.com/Ibrahim-Al-Jid/relief-convoy-disaster-logistics) - 24 جدول 3NF، 13 trigger لقواعد العمل، 3 views، 14 استعلام، الأربعة استعلامات الإجبارية اتراجعوا بكود Python مستقل، 30 حالة داتا غلط اترفضت مع positive control، واختبار حجم.
 
 ## كل مشروع بيتبني إزاي
 
