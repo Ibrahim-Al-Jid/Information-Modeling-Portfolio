@@ -14,7 +14,7 @@
 | 4 | Whose Was It? ملكية قطع المتاحف | المتاحف والمجموعات | 10 جداول 3NF، 5 triggers، 2 views، 13 استعلام | [whose-was-it-museum-provenance](https://github.com/Ibrahim-Al-Jid/whose-was-it-museum-provenance) |
 | 5 | The Prerequisite Maze: المناهج والجداول | التعليم العالي | 16 جدول 3NF، 10 triggers، 3 views، 12 استعلام | [prerequisite-maze-curriculum-timetable](https://github.com/Ibrahim-Al-Jid/prerequisite-maze-curriculum-timetable) |
 | 6 | Gam'eya: الجمعيات | تمويل غير رسمي | 16 جدول 3NF، 16 trigger، 5 views، 14 استعلام | [gameya-rotating-savings-circles](https://github.com/Ibrahim-Al-Jid/gameya-rotating-savings-circles) |
-| 7 | The Plot That Split: تاريخ الأرض والمحاصيل | الزراعة | جاري البناء | - |
+| 7 | The Plot That Split: تاريخ الأرض والمحاصيل | الزراعة | 15 جدول 3NF، 13 trigger، 3 views، 12 استعلام | [plot-that-split-farm-land-crop-history](https://github.com/Ibrahim-Al-Jid/plot-that-split-farm-land-crop-history) |
 | 8 | Family Tree With Doubt: شجرة عائلة بمصادر متعارضة | الأنساب والأرشيف | 14 جدول 3NF، 15 trigger، 14 views، 17 استعلام | [family-tree-with-doubt-genealogy](https://github.com/Ibrahim-Al-Jid/family-tree-with-doubt-genealogy) |
 | 9 | Scene 42: جدول تصوير فيلم | إنتاج الأفلام | 22 جدول 3NF، 9 triggers، 6 views، 12 استعلام | [scene-42-film-production-schedule](https://github.com/Ibrahim-Al-Jid/scene-42-film-production-schedule) |
 | 10 | Relief Convoy: لوجستيات الكوارث | الإغاثة | 24 جدول 3NF، 13 trigger، 3 views، 14 استعلام | [relief-convoy-disaster-logistics](https://github.com/Ibrahim-Al-Jid/relief-convoy-disaster-logistics) |
@@ -33,6 +33,8 @@
 
 **الريبو:** [recall-in-four-hours-lot-genealogy](https://github.com/Ibrahim-Al-Jid/recall-in-four-hours-lot-genealogy) - 23 جدول 3NF، 9 triggers، 2 views، 16 استعلام، التتبع اتأكد بسكريبت Python مستقل، 16 إدخال غلط اترفضوا، واختبار حجم على 1.5 مليون pack.
 
+**الرسومات:** [الـ E-R المفاهيمي](https://github.com/Ibrahim-Al-Jid/recall-in-four-hours-lot-genealogy/blob/main/diagrams/conceptual_er.png) - [النموذج اللوجيكال](https://github.com/Ibrahim-Al-Jid/recall-in-four-hours-lot-genealogy/blob/main/diagrams/logical_model.png)
+
 ### 2. Wearing Many Hats: سجل قضايا المحاكم
 
 **المشكلة.** محكمة بتسجل قضايا وأطراف ومحامين وقضاة وجلسات ومستندات وأحكام واستئنافات. الشخص الواحد ممكن يكون مدعي في قضية وشاهد في تانية وقاضي في تالتة. القضايا بتستأنف لحد النقض، وبتعاد وبتندمج وبتتقسم؛ الأحكام بتتعدل أو بتتنقض؛ وقضايا سرية لازم جزء منها يتخبى عن أدوار معينة.
@@ -42,6 +44,8 @@
 **الاستعلامات.** الناس اللي لعبت أكتر من دور؛ سلسلة الاستئناف الكاملة لقضية؛ القضاة اللي قعدوا في هيئة حكمها اتلغى بعدين؛ القضايا اللي اتأجلت أكتر من مرتين.
 
 **الريبو:** [wearing-many-hats-court-case-registry](https://github.com/Ibrahim-Al-Jid/wearing-many-hats-court-case-registry) - 16 جدول 3NF، 10 triggers لقواعد العمل، 3 views، 12 استعلام، مراجعة مستقلة للاستعلامات الأربعة الأساسية، 16 statement غلط اترفضوا، واختبار حجم على 8000 قضية و40000 جلسة.
+
+**الرسومات:** [الـ E-R المفاهيمي](https://github.com/Ibrahim-Al-Jid/wearing-many-hats-court-case-registry/blob/main/diagrams/conceptual_er.png) - [النموذج اللوجيكال](https://github.com/Ibrahim-Al-Jid/wearing-many-hats-court-case-registry/blob/main/diagrams/logical_model.png)
 
 ### 3. Legal to Fly: جدولة أطقم الطيران
 
@@ -53,6 +57,8 @@
 
 **الريبو:** [legal-to-fly-crew-rostering](https://github.com/Ibrahim-Al-Jid/legal-to-fly-crew-rostering) - 23 جدول 3NF، 15 trigger لقواعد العمل والراحة، 6 views، 16 استعلام، داتا 70 فرد طاقم و33 leg، و16 اختبار قاعدة لازم يترفضوا و3 لازم يعدوا.
 
+**الرسومات:** [الـ E-R المفاهيمي](https://github.com/Ibrahim-Al-Jid/legal-to-fly-crew-rostering/blob/main/diagrams/conceptual_er.png) - [النموذج اللوجيكال](https://github.com/Ibrahim-Al-Jid/legal-to-fly-crew-rostering/blob/main/diagrams/logical_model.png)
+
 ### 4. Whose Was It? ملكية قطع المتاحف
 
 **المشكلة.** متحف عنده 80 ألف قطعة قصص ملكيتها ناقصة: عيلة ملكتها لحد حوالي 1920، اتباعت في 1935 أو 1937، اتصادرت، اترممت ثلاث مرات، اتعارت لست معارض، وأجزاء من نفس القطعة في متاحف تانية. أمناء المتحف بيكتبوا "غالباً"، وبيدوا فترات تواريخ، وبيستشهدوا بمصادر بتتعارض مع بعضها. المتحف لازم يجاوب على أسئلة الملكية من غير ما يدّعي إنه عارف أكتر من الحقيقة.
@@ -62,6 +68,8 @@
 **الاستعلامات.** القطع اللي عندها فراغ في الملكية أكتر من 5 سنين بين 1933 و1945؛ القطع اللي أجزاؤها في مؤسسات مختلفة؛ أزواج الادعاءات اللي بتتعارض عن المالك في نفس الفترة.
 
 **الريبو:** [whose-was-it-museum-provenance](https://github.com/Ibrahim-Al-Jid/whose-was-it-museum-provenance) - 10 جداول 3NF، 5 triggers، 2 views، 13 استعلام، الخمس إجابات الأساسية اتعاد حسابها بكود Python مستقل، 12 اختبار داتا غلط، وحدّين صريحين مكتوبين في ملف المشاكل.
+
+**الرسومات:** [الـ E-R المفاهيمي](https://github.com/Ibrahim-Al-Jid/whose-was-it-museum-provenance/blob/main/diagrams/conceptual_er.png) - [النموذج اللوجيكال](https://github.com/Ibrahim-Al-Jid/whose-was-it-museum-provenance/blob/main/diagrams/logical_model.png)
 
 ### 5. The Prerequisite Maze: المناهج والجداول
 
@@ -73,6 +81,8 @@
 
 **الريبو:** [prerequisite-maze-curriculum-timetable](https://github.com/Ibrahim-Al-Jid/prerequisite-maze-curriculum-timetable) - 16 جدول 3NF، 10 triggers لقواعد العمل، 3 views، 12 استعلام، الثلاثة استعلامات الإجبارية اتراجعوا بكود Python مستقل، 16 statement غلط اترفضوا، واختبار حجم على 72000 تسجيل.
 
+**الرسومات:** [الـ E-R المفاهيمي](https://github.com/Ibrahim-Al-Jid/prerequisite-maze-curriculum-timetable/blob/main/diagrams/conceptual_er.png) - [النموذج اللوجيكال](https://github.com/Ibrahim-Al-Jid/prerequisite-maze-curriculum-timetable/blob/main/diagrams/logical_model.png)
+
 ### 6. Gam'eya: الجمعيات
 
 **المشكلة.** في الجمعية، 12 شخص بيدفعوا مبلغ ثابت كل شهر وواحد بياخد القبضة كل شهر بترتيب متفق عليه. الناس بتبدل أدوار، وواحد ممكن يمسك سهمين، وواحد بينسحب في النص، وضامن بيدفع عن متأخر، والمنظم بيكتب في كشكول. المنظم عايز سجل عادل قابل للمراجعة من غير خلافات على مين دفع إيه.
@@ -83,6 +93,8 @@
 
 **الريبو:** [gameya-rotating-savings-circles](https://github.com/Ibrahim-Al-Jid/gameya-rotating-savings-circles) - 16 جدول 3NF، 16 trigger، 5 views، 14 استعلام، مراجعة مستقلة للاستعلامات الأربعة الأساسية، 31 statement غلط اترفضوا، اختبار حجم على 1000 جمعية، والثغرات غير المحلولة مكتوبة مش مخبية.
 
+**الرسومات:** [الـ E-R المفاهيمي](https://github.com/Ibrahim-Al-Jid/gameya-rotating-savings-circles/blob/main/diagrams/conceptual_er.png) - [النموذج اللوجيكال](https://github.com/Ibrahim-Al-Jid/gameya-rotating-savings-circles/blob/main/diagrams/logical_model.png)
+
 ### 7. The Plot That Split: تاريخ الأرض والمحاصيل
 
 **المشكلة.** تعاونية زراعية بتدير آلاف قطع الأرض. القطع بتتقسم بين الورثة، وبتندمج لما حد يشتري، وبتتأجر كل موسم لمزارعين مختلفين، وبتتزرع محصول مختلف كل موسم، وبتتروى من ترع مشتركة بجدول أدوار، وبتتعمل لها تحاليل تربة. علشان تنصح مزارع، التعاونية محتاجة تاريخ نفس قطعة الأرض بالظبط، حتى بعد ما حدودها اتغيرت.
@@ -91,7 +103,9 @@
 
 **الاستعلامات.** تاريخ المحاصيل للأرض اللي بقت قطعة معينة قبل ما تتقسم؛ القطع اللي اتروت من ترعة معينة في أسبوع معين؛ المزارعين اللي أجروا قطعتين من نفس المالك في نفس الموسم.
 
-**الريبو:** جاري البناء.
+**الريبو:** [plot-that-split-farm-land-crop-history](https://github.com/Ibrahim-Al-Jid/plot-that-split-farm-land-crop-history) - 15 جدول 3NF، 13 trigger (قواعد R1-R10)، 3 views، 12 استعلام، والرسمتين مرسومين من الداتابيز نفسها.
+
+**الرسومات:** [الـ E-R المفاهيمي](https://github.com/Ibrahim-Al-Jid/plot-that-split-farm-land-crop-history/blob/main/diagrams/conceptual_er.png) - [النموذج اللوجيكال](https://github.com/Ibrahim-Al-Jid/plot-that-split-farm-land-crop-history/blob/main/diagrams/logical_model.png)
 
 ### 8. Family Tree With Doubt: شجرة عائلة بمصادر متعارضة
 
@@ -103,6 +117,8 @@
 
 **الريبو:** [family-tree-with-doubt-genealogy](https://github.com/Ibrahim-Al-Jid/family-tree-with-doubt-genealogy) - 14 جدول 3NF، 15 trigger، 14 views، 17 استعلام، الاستعلامات الأربعة الأساسية اتراجعوا بكود Python مستقل، 33 statement غلط اترفضوا، واختبار حجم على 100 ألف شخص. خمس مشاكل غير محلولة مكتوبة مش مخبية.
 
+**الرسومات:** [الـ E-R المفاهيمي](https://github.com/Ibrahim-Al-Jid/family-tree-with-doubt-genealogy/blob/main/diagrams/conceptual_er.png) - [النموذج اللوجيكال](https://github.com/Ibrahim-Al-Jid/family-tree-with-doubt-genealogy/blob/main/diagrams/logical_model.png)
+
 ### 9. Scene 42: جدول تصوير فيلم
 
 **المشكلة.** المنتج لازم يصوّر 120 مشهد في 40 يوم. المشاهد محتاجة ممثلين فاضيين في أيام معينة، وأماكن بتصاريح ووقت سفر، وإكسسوارات وعربيات، وطاقم، ووقت من اليوم. المشاهد بتتصور مش بالترتيب والتغييرات بتيجي في آخر لحظة، فالجدول لازم يجاوب: لو ممثل غاب يومين، أنهي مشاهد لسه تتصور.
@@ -113,6 +129,8 @@
 
 **الريبو:** [scene-42-film-production-schedule](https://github.com/Ibrahim-Al-Jid/scene-42-film-production-schedule) - 22 جدول 3NF، 9 triggers لقواعد العمل، 6 views، 12 استعلام، والرسمتين مرسومين من النموذج.
 
+**الرسومات:** [الـ E-R المفاهيمي](https://github.com/Ibrahim-Al-Jid/scene-42-film-production-schedule/blob/main/diagrams/conceptual_er.png) - [النموذج اللوجيكال](https://github.com/Ibrahim-Al-Jid/scene-42-film-production-schedule/blob/main/diagrams/logical_model.png)
+
 ### 10. Relief Convoy: لوجستيات الكوارث
 
 **المشكلة.** بعد زلزال، المتبرعين بيبعتوا حاجات عينية وفلوس، والمخازن فيها مخزون، والمواكب بتنقل شحنات مختلطة للمأوى والاحتياجات بتتغير كل ساعة. الحاجات بتيجي في kits، وبعض الحاجات ممكن تبدل غيرها بنسبة مختلفة، والحاجات بتنتهي صلاحيتها، والمواكب بتتغير مسارها. والمراجعين لازم يشوفوا كل تبرع راح فين.
@@ -122,6 +140,8 @@
 **الاستعلامات.** الاحتياجات غير المغطاة لكل مأوى وفئة؛ تتبع تبرع لكل مأوى وصله جزء منه؛ المخزون المنتهي في مخزن معين؛ المواكب اللي شايلة أصناف مبدلة.
 
 **الريبو:** [relief-convoy-disaster-logistics](https://github.com/Ibrahim-Al-Jid/relief-convoy-disaster-logistics) - 24 جدول 3NF، 13 trigger لقواعد العمل، 3 views، 14 استعلام، الأربعة استعلامات الإجبارية اتراجعوا بكود Python مستقل، 30 حالة داتا غلط اترفضت مع positive control، واختبار حجم.
+
+**الرسومات:** [الـ E-R المفاهيمي](https://github.com/Ibrahim-Al-Jid/relief-convoy-disaster-logistics/blob/main/diagrams/conceptual_er.png) - [النموذج اللوجيكال](https://github.com/Ibrahim-Al-Jid/relief-convoy-disaster-logistics/blob/main/diagrams/logical_model.png)
 
 ## كل مشروع بيتبني إزاي
 

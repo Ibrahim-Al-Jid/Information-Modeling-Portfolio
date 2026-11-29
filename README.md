@@ -14,7 +14,7 @@ Ten database design projects from the Information Modeling Project (Faculty of C
 | 4 | Whose Was It? Museum Provenance | Museums and collections | 10 tables in 3NF, 5 triggers, 2 views, 13 queries | [whose-was-it-museum-provenance](https://github.com/Ibrahim-Al-Jid/whose-was-it-museum-provenance) |
 | 5 | The Prerequisite Maze: Curriculum and Timetable | Higher education | 16 tables in 3NF, 10 triggers, 3 views, 12 queries | [prerequisite-maze-curriculum-timetable](https://github.com/Ibrahim-Al-Jid/prerequisite-maze-curriculum-timetable) |
 | 6 | Gam'eya: Rotating Savings Circles | Informal finance | 16 tables in 3NF, 16 triggers, 5 views, 14 queries | [gameya-rotating-savings-circles](https://github.com/Ibrahim-Al-Jid/gameya-rotating-savings-circles) |
-| 7 | The Plot That Split: Farm Land and Crop History | Agriculture | in progress | - |
+| 7 | The Plot That Split: Farm Land and Crop History | Agriculture | 15 tables in 3NF, 13 triggers, 3 views, 12 queries | [plot-that-split-farm-land-crop-history](https://github.com/Ibrahim-Al-Jid/plot-that-split-farm-land-crop-history) |
 | 8 | Family Tree With Doubt: Genealogy of Conflicting Records | Archival genealogy | 14 tables in 3NF, 15 triggers, 14 views, 17 queries | [family-tree-with-doubt-genealogy](https://github.com/Ibrahim-Al-Jid/family-tree-with-doubt-genealogy) |
 | 9 | Scene 42: A Film Production Schedule | Film production | 22 tables in 3NF, 9 triggers, 6 views, 12 queries | [scene-42-film-production-schedule](https://github.com/Ibrahim-Al-Jid/scene-42-film-production-schedule) |
 | 10 | Relief Convoy: Disaster Logistics | Humanitarian logistics | 24 tables in 3NF, 13 triggers, 3 views, 14 queries | [relief-convoy-disaster-logistics](https://github.com/Ibrahim-Al-Jid/relief-convoy-disaster-logistics) |
@@ -33,6 +33,8 @@ Every finished project runs on SQLite from a build script, and every number abov
 
 **Repository:** [recall-in-four-hours-lot-genealogy](https://github.com/Ibrahim-Al-Jid/recall-in-four-hours-lot-genealogy) - 23 tables in 3NF, 9 triggers, 2 views, 16 queries, traces checked by an independent Python script, 16 bad inserts rejected, and a scale test on 1.5 million packs.
 
+**Diagrams:** [conceptual E-R](https://github.com/Ibrahim-Al-Jid/recall-in-four-hours-lot-genealogy/blob/main/diagrams/conceptual_er.png) - [logical model](https://github.com/Ibrahim-Al-Jid/recall-in-four-hours-lot-genealogy/blob/main/diagrams/logical_model.png)
+
 ### 2. Wearing Many Hats: A Court Case Registry
 
 **Business problem.** A court records cases, parties, lawyers, judges, hearings, documents, rulings and appeals. One person can be a plaintiff in one case, a witness in another and a judge in a third. Cases are appealed up to cassation, retried, merged and split; rulings are amended or overturned; some cases are confidential and parts of them must stay hidden from some roles.
@@ -42,6 +44,8 @@ Every finished project runs on SQLite from a build script, and every number abov
 **Queries it answers.** People who held more than one role; the complete appeal chain from a case; judges who sat on a panel whose ruling was overturned; cases postponed more than twice.
 
 **Repository:** [wearing-many-hats-court-case-registry](https://github.com/Ibrahim-Al-Jid/wearing-many-hats-court-case-registry) - 16 tables in 3NF, 10 business-rule triggers, 3 views, 12 queries, an independent re-check of the four core queries, 16 bad statements rejected, and a scale test on 8,000 cases and 40,000 hearings.
+
+**Diagrams:** [conceptual E-R](https://github.com/Ibrahim-Al-Jid/wearing-many-hats-court-case-registry/blob/main/diagrams/conceptual_er.png) - [logical model](https://github.com/Ibrahim-Al-Jid/wearing-many-hats-court-case-registry/blob/main/diagrams/logical_model.png)
 
 ### 3. Legal to Fly: Airline Crew Rostering
 
@@ -53,6 +57,8 @@ Every finished project runs on SQLite from a build script, and every number abov
 
 **Repository:** [legal-to-fly-crew-rostering](https://github.com/Ibrahim-Al-Jid/legal-to-fly-crew-rostering) - 23 tables in 3NF, 15 triggers enforcing the duty and rest rules, 6 views, 16 queries, a sample roster of 70 crew and 33 legs, and 16 rule tests that must be refused plus 3 that must be allowed.
 
+**Diagrams:** [conceptual E-R](https://github.com/Ibrahim-Al-Jid/legal-to-fly-crew-rostering/blob/main/diagrams/conceptual_er.png) - [logical model](https://github.com/Ibrahim-Al-Jid/legal-to-fly-crew-rostering/blob/main/diagrams/logical_model.png)
+
 ### 4. Whose Was It? Museum Provenance
 
 **Business problem.** A museum holds 80,000 objects whose ownership stories are incomplete: owned by a family until about 1920, sold in 1935 or 1937, confiscated, restored three times, loaned to six exhibitions, with fragments of the same object in other museums. Curators write "probably", give date ranges and cite sources that disagree. The museum must answer ownership questions without pretending to know more than it does.
@@ -62,6 +68,8 @@ Every finished project runs on SQLite from a build script, and every number abov
 **Queries it answers.** Objects with an ownership gap of more than five years between 1933 and 1945; objects whose parts are held by different institutions; pairs of claims that contradict each other about the owner in the same period.
 
 **Repository:** [whose-was-it-museum-provenance](https://github.com/Ibrahim-Al-Jid/whose-was-it-museum-provenance) - 10 tables in 3NF, 5 triggers, 2 views, 13 queries, the five key answers recomputed in independent Python, 12 bad-data tests, and two honest limits written into the problems log.
+
+**Diagrams:** [conceptual E-R](https://github.com/Ibrahim-Al-Jid/whose-was-it-museum-provenance/blob/main/diagrams/conceptual_er.png) - [logical model](https://github.com/Ibrahim-Al-Jid/whose-was-it-museum-provenance/blob/main/diagrams/logical_model.png)
 
 ### 5. The Prerequisite Maze: Curriculum and Timetable
 
@@ -73,6 +81,8 @@ Every finished project runs on SQLite from a build script, and every number abov
 
 **Repository:** [prerequisite-maze-curriculum-timetable](https://github.com/Ibrahim-Al-Jid/prerequisite-maze-curriculum-timetable) - 16 tables in 3NF, 10 business-rule triggers, 3 views, 12 queries, the three required audits re-checked in independent Python, 16 bad statements rejected, and a scale test on 72,000 registrations.
 
+**Diagrams:** [conceptual E-R](https://github.com/Ibrahim-Al-Jid/prerequisite-maze-curriculum-timetable/blob/main/diagrams/conceptual_er.png) - [logical model](https://github.com/Ibrahim-Al-Jid/prerequisite-maze-curriculum-timetable/blob/main/diagrams/logical_model.png)
+
 ### 6. Gam'eya: Rotating Savings Circles
 
 **Business problem.** In a gam'eya, twelve people pay a fixed amount every month and one member takes the whole pot each month in an agreed order. People swap turns, one member holds two shares, someone drops out mid-cycle, a guarantor covers a late payer, and the organizer keeps the book in a notebook. The organizer wants a fair, auditable record and no more disputes about who paid what.
@@ -83,6 +93,8 @@ Every finished project runs on SQLite from a build script, and every number abov
 
 **Repository:** [gameya-rotating-savings-circles](https://github.com/Ibrahim-Al-Jid/gameya-rotating-savings-circles) - 16 tables in 3NF, 16 triggers, 5 views, 14 queries, an independent re-check of the four core queries, 31 bad statements rejected, a scale test on 1,000 circles, and the unsolved gaps written down instead of hidden.
 
+**Diagrams:** [conceptual E-R](https://github.com/Ibrahim-Al-Jid/gameya-rotating-savings-circles/blob/main/diagrams/conceptual_er.png) - [logical model](https://github.com/Ibrahim-Al-Jid/gameya-rotating-savings-circles/blob/main/diagrams/logical_model.png)
+
 ### 7. The Plot That Split: Farm Land and Crop History
 
 **Business problem.** A farming cooperative manages thousands of plots. Plots are divided between heirs, merged by buyers, rented per season to different farmers, planted with a different crop each season, irrigated from shared canals on a turn schedule, and tested for soil quality. To advise a farmer, the cooperative needs the history of the exact piece of land, even after its boundaries changed.
@@ -91,7 +103,9 @@ Every finished project runs on SQLite from a build script, and every number abov
 
 **Queries it answers.** The crop history of the land that is now plot P, before it was split; plots irrigated from canal C in week W; farmers who rented two plots from the same owner in the same season.
 
-**Repository:** in progress.
+**Repository:** [plot-that-split-farm-land-crop-history](https://github.com/Ibrahim-Al-Jid/plot-that-split-farm-land-crop-history) - 15 tables in 3NF, 13 triggers (rules R1-R10), 3 views, 12 queries, and both diagrams drawn from the live database.
+
+**Diagrams:** [conceptual E-R](https://github.com/Ibrahim-Al-Jid/plot-that-split-farm-land-crop-history/blob/main/diagrams/conceptual_er.png) - [logical model](https://github.com/Ibrahim-Al-Jid/plot-that-split-farm-land-crop-history/blob/main/diagrams/logical_model.png)
 
 ### 8. Family Tree With Doubt: Genealogy of Conflicting Records
 
@@ -103,6 +117,8 @@ Every finished project runs on SQLite from a build script, and every number abov
 
 **Repository:** [family-tree-with-doubt-genealogy](https://github.com/Ibrahim-Al-Jid/family-tree-with-doubt-genealogy) - 14 tables in 3NF, 15 triggers, 14 views, 17 queries, the four core queries re-checked in independent Python, 33 bad statements rejected, and a scale test on 100,000 persons. Five unsolved problems are written down instead of hidden.
 
+**Diagrams:** [conceptual E-R](https://github.com/Ibrahim-Al-Jid/family-tree-with-doubt-genealogy/blob/main/diagrams/conceptual_er.png) - [logical model](https://github.com/Ibrahim-Al-Jid/family-tree-with-doubt-genealogy/blob/main/diagrams/logical_model.png)
+
 ### 9. Scene 42: A Film Production Schedule
 
 **Business problem.** A producer must shoot 120 scenes in 40 days. Scenes need actors who are free only on some days, locations with permits and travel time, props and vehicles, crew, and a time of day. Scenes are shot out of order and changes arrive at the last minute, so the schedule has to answer what can still be shot if an actor disappears for two days.
@@ -113,6 +129,8 @@ Every finished project runs on SQLite from a build script, and every number abov
 
 **Repository:** [scene-42-film-production-schedule](https://github.com/Ibrahim-Al-Jid/scene-42-film-production-schedule) - 22 tables in 3NF, 9 business-rule triggers, 6 views, 12 queries, and both diagrams drawn from the model.
 
+**Diagrams:** [conceptual E-R](https://github.com/Ibrahim-Al-Jid/scene-42-film-production-schedule/blob/main/diagrams/conceptual_er.png) - [logical model](https://github.com/Ibrahim-Al-Jid/scene-42-film-production-schedule/blob/main/diagrams/logical_model.png)
+
 ### 10. Relief Convoy: Disaster Logistics
 
 **Business problem.** After an earthquake, donors send items in kind and money, warehouses hold stock, and convoys carry mixed loads to shelters while needs change by the hour. Items come in kits, some items can substitute others at a different ratio, items expire, and convoys are rerouted. Auditors must see where each donation ended up.
@@ -122,6 +140,8 @@ Every finished project runs on SQLite from a build script, and every number abov
 **Queries it answers.** Unmet needs per shelter and category; tracing a donation to every shelter that received part of it; expired stock in a warehouse; convoys carrying substituted items.
 
 **Repository:** [relief-convoy-disaster-logistics](https://github.com/Ibrahim-Al-Jid/relief-convoy-disaster-logistics) - 24 tables in 3NF, 13 business-rule triggers, 3 views, 14 queries, the four required queries re-checked in independent Python, 30 bad-data rejections plus a positive control, and a volume scale test.
+
+**Diagrams:** [conceptual E-R](https://github.com/Ibrahim-Al-Jid/relief-convoy-disaster-logistics/blob/main/diagrams/conceptual_er.png) - [logical model](https://github.com/Ibrahim-Al-Jid/relief-convoy-disaster-logistics/blob/main/diagrams/logical_model.png)
 
 ## How each project is built
 
