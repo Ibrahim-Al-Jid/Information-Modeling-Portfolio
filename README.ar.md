@@ -15,7 +15,7 @@
 | 5 | The Prerequisite Maze: المناهج والجداول | التعليم العالي | 16 جدول 3NF، 10 triggers، 3 views، 12 استعلام | [prerequisite-maze-curriculum-timetable](https://github.com/Ibrahim-Al-Jid/prerequisite-maze-curriculum-timetable) |
 | 6 | Gam'eya: الجمعيات | تمويل غير رسمي | 16 جدول 3NF، 16 trigger، 5 views، 14 استعلام | [gameya-rotating-savings-circles](https://github.com/Ibrahim-Al-Jid/gameya-rotating-savings-circles) |
 | 7 | The Plot That Split: تاريخ الأرض والمحاصيل | الزراعة | جاري البناء | - |
-| 8 | Family Tree With Doubt: شجرة عائلة بمصادر متعارضة | الأنساب والأرشيف | جاري البناء | - |
+| 8 | Family Tree With Doubt: شجرة عائلة بمصادر متعارضة | الأنساب والأرشيف | 14 جدول 3NF، 15 trigger، 14 views، 17 استعلام | [family-tree-with-doubt-genealogy](https://github.com/Ibrahim-Al-Jid/family-tree-with-doubt-genealogy) |
 | 9 | Scene 42: جدول تصوير فيلم | إنتاج الأفلام | جاري البناء | - |
 | 10 | Relief Convoy: لوجستيات الكوارث | الإغاثة | جاري البناء | - |
 
@@ -101,7 +101,7 @@
 
 **الاستعلامات.** الإخوات من أب أو أم لشخص معين؛ كل الأجداد لحد أربع أجيال؛ الناس اللي مصادرهم بتدي تواريخ ميلاد متعارضة؛ المرشحين للتكرار بنفس شكل الاسم وسنة الميلاد.
 
-**الريبو:** جاري البناء.
+**الريبو:** [family-tree-with-doubt-genealogy](https://github.com/Ibrahim-Al-Jid/family-tree-with-doubt-genealogy) - 14 جدول 3NF، 15 trigger، 14 views، 17 استعلام، الاستعلامات الأربعة الأساسية اتراجعوا بكود Python مستقل، 33 statement غلط اترفضوا، واختبار حجم على 100 ألف شخص. خمس مشاكل غير محلولة مكتوبة مش مخبية.
 
 ### 9. Scene 42: جدول تصوير فيلم
 

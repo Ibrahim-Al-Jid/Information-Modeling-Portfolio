@@ -15,7 +15,7 @@ Ten database design projects from the Information Modeling Project (Faculty of C
 | 5 | The Prerequisite Maze: Curriculum and Timetable | Higher education | 16 tables in 3NF, 10 triggers, 3 views, 12 queries | [prerequisite-maze-curriculum-timetable](https://github.com/Ibrahim-Al-Jid/prerequisite-maze-curriculum-timetable) |
 | 6 | Gam'eya: Rotating Savings Circles | Informal finance | 16 tables in 3NF, 16 triggers, 5 views, 14 queries | [gameya-rotating-savings-circles](https://github.com/Ibrahim-Al-Jid/gameya-rotating-savings-circles) |
 | 7 | The Plot That Split: Farm Land and Crop History | Agriculture | in progress | - |
-| 8 | Family Tree With Doubt: Genealogy of Conflicting Records | Archival genealogy | in progress | - |
+| 8 | Family Tree With Doubt: Genealogy of Conflicting Records | Archival genealogy | 14 tables in 3NF, 15 triggers, 14 views, 17 queries | [family-tree-with-doubt-genealogy](https://github.com/Ibrahim-Al-Jid/family-tree-with-doubt-genealogy) |
 | 9 | Scene 42: A Film Production Schedule | Film production | in progress | - |
 | 10 | Relief Convoy: Disaster Logistics | Humanitarian logistics | in progress | - |
 
@@ -101,7 +101,7 @@ Every finished project runs on SQLite from a build script, and every number abov
 
 **Queries it answers.** Half-siblings of a person; all ancestors up to four generations; people whose sources give conflicting birth dates; duplicate candidates with the same name variant and birth year.
 
-**Repository:** in progress.
+**Repository:** [family-tree-with-doubt-genealogy](https://github.com/Ibrahim-Al-Jid/family-tree-with-doubt-genealogy) - 14 tables in 3NF, 15 triggers, 14 views, 17 queries, the four core queries re-checked in independent Python, 33 bad statements rejected, and a scale test on 100,000 persons. Five unsolved problems are written down instead of hidden.
 
 ### 9. Scene 42: A Film Production Schedule
 
