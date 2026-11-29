@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | 1 | Recall in Four Hours: تتبع الـ lots في مصنع بسكويت | تتبع التصنيع | 23 جدول 3NF، 9 triggers، 2 views، 16 استعلام | [recall-in-four-hours-lot-genealogy](https://github.com/Ibrahim-Al-Jid/recall-in-four-hours-lot-genealogy) |
 | 2 | Wearing Many Hats: سجل قضايا المحاكم | القضاء | 16 جدول 3NF، 10 triggers، 3 views، 12 استعلام | [wearing-many-hats-court-case-registry](https://github.com/Ibrahim-Al-Jid/wearing-many-hats-court-case-registry) |
-| 3 | Legal to Fly: جدولة أطقم الطيران | تشغيل الطيران | جاري البناء | - |
+| 3 | Legal to Fly: جدولة أطقم الطيران | تشغيل الطيران | 23 جدول 3NF، 15 trigger، 6 views، 16 استعلام | [legal-to-fly-crew-rostering](https://github.com/Ibrahim-Al-Jid/legal-to-fly-crew-rostering) |
 | 4 | Whose Was It? ملكية قطع المتاحف | المتاحف والمجموعات | جاري البناء | - |
 | 5 | The Prerequisite Maze: المناهج والجداول | التعليم العالي | 16 جدول 3NF، 10 triggers، 3 views، 12 استعلام | [prerequisite-maze-curriculum-timetable](https://github.com/Ibrahim-Al-Jid/prerequisite-maze-curriculum-timetable) |
 | 6 | Gam'eya: الجمعيات | تمويل غير رسمي | 16 جدول 3NF، 16 trigger، 5 views، 14 استعلام | [gameya-rotating-savings-circles](https://github.com/Ibrahim-Al-Jid/gameya-rotating-savings-circles) |
@@ -51,7 +51,7 @@
 
 **الاستعلامات.** الطاقم المؤهل لطيارة معينة وعنده 12 ساعة راحة قبل leg؛ الـ legs الناقصة وظايف؛ الطاقم اللي مؤهله بينتهي خلال 30 يوم ومكلف بعد كده.
 
-**الريبو:** جاري البناء.
+**الريبو:** [legal-to-fly-crew-rostering](https://github.com/Ibrahim-Al-Jid/legal-to-fly-crew-rostering) - 23 جدول 3NF، 15 trigger لقواعد العمل والراحة، 6 views، 16 استعلام، داتا 70 فرد طاقم و33 leg، و16 اختبار قاعدة لازم يترفضوا و3 لازم يعدوا.
 
 ### 4. Whose Was It? ملكية قطع المتاحف
 

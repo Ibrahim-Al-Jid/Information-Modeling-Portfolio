@@ -10,7 +10,7 @@ Ten database design projects from the Information Modeling Project (Faculty of C
 | --- | --- | --- | --- | --- |
 | 1 | Recall in Four Hours: A Food Factory's Lot Genealogy | Manufacturing traceability | 23 tables in 3NF, 9 triggers, 2 views, 16 queries | [recall-in-four-hours-lot-genealogy](https://github.com/Ibrahim-Al-Jid/recall-in-four-hours-lot-genealogy) |
 | 2 | Wearing Many Hats: A Court Case Registry | Courts and judiciary | 16 tables in 3NF, 10 triggers, 3 views, 12 queries | [wearing-many-hats-court-case-registry](https://github.com/Ibrahim-Al-Jid/wearing-many-hats-court-case-registry) |
-| 3 | Legal to Fly: Airline Crew Rostering | Aviation operations | in progress | - |
+| 3 | Legal to Fly: Airline Crew Rostering | Aviation operations | 23 tables in 3NF, 15 triggers, 6 views, 16 queries | [legal-to-fly-crew-rostering](https://github.com/Ibrahim-Al-Jid/legal-to-fly-crew-rostering) |
 | 4 | Whose Was It? Museum Provenance | Museums and collections | in progress | - |
 | 5 | The Prerequisite Maze: Curriculum and Timetable | Higher education | 16 tables in 3NF, 10 triggers, 3 views, 12 queries | [prerequisite-maze-curriculum-timetable](https://github.com/Ibrahim-Al-Jid/prerequisite-maze-curriculum-timetable) |
 | 6 | Gam'eya: Rotating Savings Circles | Informal finance | 16 tables in 3NF, 16 triggers, 5 views, 14 queries | [gameya-rotating-savings-circles](https://github.com/Ibrahim-Al-Jid/gameya-rotating-savings-circles) |
@@ -51,7 +51,7 @@ Every finished project runs on SQLite from a build script, and every number abov
 
 **Queries it answers.** Crew qualified for aircraft A with 12 hours of rest before leg L; legs with missing positions; crew whose qualification expires within 30 days and who are assigned after that date.
 
-**Repository:** in progress.
+**Repository:** [legal-to-fly-crew-rostering](https://github.com/Ibrahim-Al-Jid/legal-to-fly-crew-rostering) - 23 tables in 3NF, 15 triggers enforcing the duty and rest rules, 6 views, 16 queries, a sample roster of 70 crew and 33 legs, and 16 rule tests that must be refused plus 3 that must be allowed.
 
 ### 4. Whose Was It? Museum Provenance
 
